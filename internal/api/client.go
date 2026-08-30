@@ -3,7 +3,7 @@ package api
 import "net/http"
 
 // DefaultBaseURL is the production pkg.go.dev API base URL.
-const DefaultBaseURL = "https://pkg.go.dev/v1beta"
+const DefaultBaseURL = "https://pkg.go.dev/v1"
 
 type options struct {
 	baseURL    string
